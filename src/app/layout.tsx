@@ -45,7 +45,16 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "/",
   },
-  manifest: "/site.webmanifest",
+  manifest: "/site.webmanifest?v=2",
+  icons: {
+    icon: [
+      { url: "/favicon-96.png", sizes: "96x96", type: "image/png" },
+      { url: "/icon-192.png", sizes: "192x192", type: "image/png" },
+      { url: "/favicon.ico", sizes: "48x48", type: "image/x-icon" },
+      { url: "/icon.svg?v=2", type: "image/svg+xml", sizes: "any" },
+    ],
+    shortcut: [{ url: "/favicon.ico", type: "image/x-icon" }],
+  },
   openGraph: {
     type: "website",
     siteName: "Mustafa Durgun",

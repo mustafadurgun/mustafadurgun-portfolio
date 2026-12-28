@@ -18,9 +18,22 @@ export function Navbar() {
           href="/"
           className="flex shrink-0 items-center gap-2.5 text-sm font-semibold tracking-tight text-[#111315]"
         >
-          <span className="inline-flex h-7 w-7 items-center justify-center rounded-md bg-[#111315] font-mono text-xs font-bold text-[#faf9f6]">
-            MD
-          </span>
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            viewBox="0 0 64 64"
+            className="h-7 w-7 shrink-0"
+            aria-hidden="true"
+          >
+            <rect width="64" height="64" rx="14" fill="#111315" />
+            <path
+              fill="#FAF9F6"
+              d="M12.5 16H20.5L30.5 30.8V43.4L20 27.9V48H12.5Z"
+            />
+            <path
+              fill="#58C4A3"
+              d="M51.5 16H43.5L33.5 30.8V43.4L44 27.9V48H51.5Z"
+            />
+          </svg>
           <span className="font-[family-name:var(--font-jakarta)] text-[15px] font-bold">
             Mustafa Durgun
           </span>

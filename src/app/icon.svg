@@ -1,9 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
   <rect width="64" height="64" rx="14" fill="#111315"/>
-  <!-- Architectural geometric M (pure vector paths, zero text elements) -->
-  <path d="M12 46V18H18.4L25.5 31.2L32.6 18H39V46H33.4V28.4L27.4 39.2H23.6L17.6 28.4V46H12Z" fill="#FAF9F6"/>
-  <!-- Architectural geometric D -->
-  <path fill-rule="evenodd" clip-rule="evenodd" d="M43 18H49.2C54.6 18 58 21.8 58 27.6V36.4C58 42.2 54.6 46 49.2 46H43V18ZM48.4 23.2V40.8H49.1C51.4 40.8 52.6 39.2 52.6 36.2V27.8C52.6 24.8 51.4 23.2 49.1 23.2H48.4Z" fill="#FAF9F6"/>
-  <!-- Emerald precision accent bar -->
-  <rect x="12" y="51" width="40" height="3.5" rx="1.75" fill="#6EE7B7"/>
+  <path fill="#FAF9F6" d="M12.5 16H20.5L30.5 30.8V43.4L20 27.9V48H12.5Z"/>
+  <path fill="#58C4A3" d="M51.5 16H43.5L33.5 30.8V43.4L44 27.9V48H51.5Z"/>
 </svg>

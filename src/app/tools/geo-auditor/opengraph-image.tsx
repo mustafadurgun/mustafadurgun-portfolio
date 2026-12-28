@@ -32,22 +32,22 @@ export default function GeoAuditorOgImage() {
           }}
         >
           <div style={{ display: "flex", alignItems: "center", gap: 14 }}>
-            <div
-              style={{
-                width: 44,
-                height: 44,
-                borderRadius: 10,
-                backgroundColor: "#6EE7B7",
-                color: "#0B2922",
-                display: "flex",
-                alignItems: "center",
-                justifyContent: "center",
-                fontSize: 20,
-                fontWeight: 800,
-              }}
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 64 64"
+              width="46"
+              height="46"
             >
-              MD
-            </div>
+              <rect width="64" height="64" rx="14" fill="#1B1F23" />
+              <path
+                fill="#FAF9F6"
+                d="M12.5 16H20.5L30.5 30.8V43.4L20 27.9V48H12.5Z"
+              />
+              <path
+                fill="#58C4A3"
+                d="M51.5 16H43.5L33.5 30.8V43.4L44 27.9V48H51.5Z"
+              />
+            </svg>
             <span style={{ fontSize: 22, fontWeight: 700, color: "#FAF9F6" }}>
               mustafadurgun.dev/tools/geo-auditor
             </span>
