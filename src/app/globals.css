@@ -3,7 +3,7 @@
 @theme inline {
   --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
   --font-display: var(--font-jakarta), var(--font-inter), ui-sans-serif, system-ui, sans-serif;
-  --font-mono: var(--font-mono), ui-monospace, SFMono-Regular, Menlo, monospace;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, Menlo, monospace;
 }
 
 :root {
@@ -30,10 +30,12 @@ body {
   overflow-wrap: break-word;
 }
 
-h1,
-h2,
-h3 {
-  text-wrap: balance;
+@media (min-width: 640px) {
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
 }
 
 a,

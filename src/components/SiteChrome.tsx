@@ -13,10 +13,10 @@ export function JsonLd({ data }: { data: Record<string, unknown> }) {
 export function Navbar() {
   return (
     <header className="sticky top-0 z-40 border-b border-[#e4e1d9] bg-[#faf9f6]/92 backdrop-blur-md">
-      <div className="mx-auto flex max-w-5xl items-center justify-between gap-3 px-4 py-3.5 sm:px-8">
+      <div className="mx-auto flex max-w-5xl items-center justify-between gap-2 px-4 py-3 sm:gap-3 sm:px-8 sm:py-3.5">
         <Link
           href="/"
-          className="flex shrink-0 items-center gap-2.5 text-sm font-semibold tracking-tight text-[#111315]"
+          className="flex shrink-0 items-center gap-2 text-sm font-semibold tracking-tight text-[#111315] sm:gap-2.5"
         >
           <svg
             xmlns="http://www.w3.org/2000/svg"
@@ -34,30 +34,30 @@ export function Navbar() {
               d="M51.5 16H43.5L33.5 30.8V43.4L44 27.9V48H51.5Z"
             />
           </svg>
-          <span className="font-[family-name:var(--font-jakarta)] text-[15px] font-bold">
+          <span className="font-[family-name:var(--font-jakarta)] text-sm font-bold sm:text-[15px]">
             Mustafa Durgun
           </span>
         </Link>
 
         <nav
           aria-label="Primary navigation"
-          className="flex items-center gap-3 sm:gap-5"
+          className="flex shrink-0 items-center gap-2.5 sm:gap-5"
         >
           <Link
             href="/#work"
-            className="text-xs font-medium text-[#475059] transition-colors hover:text-[#111315] sm:text-sm"
+            className="hidden text-sm font-medium text-[#475059] transition-colors hover:text-[#111315] sm:inline-block"
           >
             Work
           </Link>
           <Link
             href="/benchmarks"
-            className="text-xs font-medium text-[#475059] transition-colors hover:text-[#111315] sm:text-sm"
+            className="py-1 text-xs font-medium text-[#475059] transition-colors hover:text-[#111315] sm:text-sm"
           >
             Benchmarks
           </Link>
           <Link
             href="/tools/geo-auditor"
-            className="inline-flex items-center gap-1.5 whitespace-nowrap rounded-full border border-[#0f5c4d]/25 bg-[#eaf4f1] px-2.5 py-1 text-xs font-semibold text-[#0f5c4d] transition-colors hover:bg-[#d8ece6] sm:px-3"
+            className="inline-flex items-center gap-1.5 whitespace-nowrap rounded-full border border-[#0f5c4d]/25 bg-[#eaf4f1] px-2.5 py-1.5 text-[11px] font-semibold text-[#0f5c4d] transition-colors hover:bg-[#d8ece6] sm:px-3 sm:py-1 sm:text-xs"
           >
             <span
               className="h-1.5 w-1.5 rounded-full bg-[#0f5c4d]"

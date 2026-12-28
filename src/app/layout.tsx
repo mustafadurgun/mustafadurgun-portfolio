@@ -7,20 +7,23 @@ import { PERSON, SITE_URL } from "@/lib/site-config";
 
 const inter = Inter({
   subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
   variable: "--font-inter",
-  display: "swap",
+  display: "optional",
 });
 
 const jakarta = Plus_Jakarta_Sans({
   subsets: ["latin"],
+  weight: ["700", "800"],
   variable: "--font-jakarta",
-  display: "swap",
+  display: "optional",
 });
 
 const mono = JetBrains_Mono({
   subsets: ["latin"],
-  variable: "--font-mono",
-  display: "swap",
+  weight: ["400", "600", "700"],
+  variable: "--font-jetbrains-mono",
+  display: "optional",
 });
 
 export const viewport: Viewport = {
