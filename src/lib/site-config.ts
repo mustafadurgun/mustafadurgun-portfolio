@@ -6,7 +6,7 @@ export const PERSON = {
   name: "Mustafa Durgun",
   role: "Technical SEO & GEO Specialist | AI-Native Growth Marketer",
   shortRole: "Technical SEO/GEO & Growth Marketer",
-  email: "mustafaadurgunn@gmail.com",
+  email: "hello@mustafadurgun.dev",
   linkedin: "https://www.linkedin.com/in/mustafadurgun/",
   github: "https://github.com/mustafadurgun",
   liveClientBuild: "https://karavanyapi.com/",
