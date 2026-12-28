@@ -91,7 +91,7 @@ export default function RootLayout({
         jobTitle: "Technical SEO & GEO Specialist | Growth Marketer",
         url: SITE_URL,
         email: `mailto:${PERSON.email}`,
-        sameAs: [PERSON.linkedin, PERSON.liveClientBuild],
+        sameAs: [PERSON.linkedin, PERSON.github, PERSON.liveClientBuild],
         address: {
           "@type": "PostalAddress",
           addressLocality: "Izmir",

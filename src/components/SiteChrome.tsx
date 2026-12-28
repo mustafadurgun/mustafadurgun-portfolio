@@ -105,6 +105,14 @@ export function Footer() {
             LinkedIn
           </a>
           <a
+            href={PERSON.github}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-[#111315] underline decoration-[#cbd5e1] underline-offset-4 hover:decoration-[#111315]"
+          >
+            GitHub
+          </a>
+          <a
             href={PERSON.liveClientBuild}
             target="_blank"
             rel="noopener noreferrer"

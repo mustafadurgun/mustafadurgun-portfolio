@@ -8,6 +8,7 @@ export const PERSON = {
   shortRole: "Technical SEO/GEO & Growth Marketer",
   email: "mustafaadurgunn@gmail.com",
   linkedin: "https://www.linkedin.com/in/mustafadurgun/",
+  github: "https://github.com/mustafadurgun",
   liveClientBuild: "https://karavanyapi.com/",
   efSetCertUrl: "https://cert.efset.org/en/zZcxon",
   englishLevel: "C1 Advanced (EF SET 63/100)",
