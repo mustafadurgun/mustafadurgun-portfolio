@@ -97,6 +97,17 @@ export default function RootLayout({
           addressLocality: "Izmir",
           addressCountry: "TR",
         },
+        hasCredential: {
+          "@type": "EducationalOccupationalCredential",
+          name: "EF SET English Certificate 63/100 (C1 Advanced)",
+          credentialCategory: "certificate",
+          url: PERSON.efSetCertUrl,
+          recognizedBy: {
+            "@type": "Organization",
+            name: "EF SET",
+            url: "https://www.efset.org/",
+          },
+        },
         knowsAbout: [
           "Technical SEO",
           "Generative Engine Optimization (GEO)",

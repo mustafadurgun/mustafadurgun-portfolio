@@ -179,14 +179,20 @@ export default function HomePage() {
               </dd>
             </div>
             <div className="rounded-xl border border-[#e4e1d9] bg-white p-4">
-              <dt className="text-xs font-medium text-[#59626c]">English &amp; Availability</dt>
+              <dt className="text-xs font-medium text-[#59626c]">English (EF SET Verified)</dt>
               <dd className="mt-1">
-                <span className="block font-[family-name:var(--font-jakarta)] text-2xl font-bold text-[#111315]">
-                  Full Prof.
+                <span className="block font-[family-name:var(--font-jakarta)] text-2xl font-bold text-[#0f5c4d]">
+                  C1 Advanced
                 </span>
-                <span className="mt-0.5 block text-xs text-[#59626c]">
-                  EMEA/UK + US ET overlap
-                </span>
+                <a
+                  href={PERSON.efSetCertUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-0.5 inline-flex items-center gap-0.5 text-xs text-[#59626c] underline decoration-[#cbd5e1] underline-offset-2 hover:text-[#0f5c4d]"
+                >
+                  63/100 · C2 Listening
+                  <ArrowUpRight className="h-3 w-3" aria-hidden="true" />
+                </a>
               </dd>
             </div>
           </dl>
