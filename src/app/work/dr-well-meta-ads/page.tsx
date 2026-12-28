@@ -9,6 +9,13 @@ export const metadata: Metadata = {
   description:
     "SEAR case study: How killing fragmented remarketing (TRY 244.92/msg) and generic urgency ads across 27 Meta campaigns—and concentrating spend into 5 hyper-local & high-hook winners—cut cost per lead by 21.3% while generating 1,465 monthly conversations.",
   alternates: { canonical: "/work/dr-well-meta-ads" },
+  openGraph: {
+    type: "article",
+    url: `${SITE_URL}/work/dr-well-meta-ads`,
+    title: "Dr. Well Barcelona & 13-Account Meta Ads Consolidation (-21.3% CPA)",
+    description:
+      "SEAR case study: Consolidating 27 Meta campaigns into 5 hyper-local & pattern-interrupt winners to cut cost per lead by 21.3% across 1,465 monthly conversations.",
+  },
 };
 
 const CAMPAIGN_TABLE = [

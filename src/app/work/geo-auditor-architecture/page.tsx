@@ -9,6 +9,13 @@ export const metadata: Metadata = {
   description:
     "Engineering case study: Why I built a 1-click deterministic Technical SEO & GEO auditor testing Googlebot's 2 MB HTML cap, non-JS AI bot raw HTML retrievability, JSON-LD extraction, and RFC 9309 robots.txt rules.",
   alternates: { canonical: "/work/geo-auditor-architecture" },
+  openGraph: {
+    type: "article",
+    url: `${SITE_URL}/work/geo-auditor-architecture`,
+    title: "Building a Deterministic AI Crawler & 2 MB HTML Limit Auditor",
+    description:
+      "Engineering case study behind my deterministic Technical SEO & GEO audit tool testing Googlebot's 2 MB cap and 11 AI crawlers.",
+  },
 };
 
 export default function GeoAuditorArchitecturePage() {

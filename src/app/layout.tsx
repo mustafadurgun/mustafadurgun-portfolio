@@ -48,7 +48,6 @@ export const metadata: Metadata = {
   manifest: "/site.webmanifest",
   openGraph: {
     type: "website",
-    url: SITE_URL,
     siteName: "Mustafa Durgun",
     title: "Mustafa Durgun | Technical SEO, GEO & AI-Native Growth Marketer",
     description:

@@ -14,6 +14,13 @@ export const metadata: Metadata = {
   description:
     "Explore 25 hand-crafted Technical SEO, GEO, AI crawler, JSON-LD, hreflang, and Paid CRO benchmarks across 5 clusters—built as a zero-thin-content Next.js App Router pSEO pilot.",
   alternates: { canonical: "/benchmarks" },
+  openGraph: {
+    type: "website",
+    url: `${SITE_URL}/benchmarks`,
+    title: "25 Technical SEO & GEO Engineering Benchmarks (pSEO Pilot)",
+    description:
+      "25 zero-thin-content Technical SEO, GEO, AI crawler, JSON-LD, hreflang, and Paid CRO benchmarks across 5 clusters.",
+  },
 };
 
 const RISK_STYLES: Record<"Critical" | "High" | "Medium", string> = {

@@ -9,6 +9,13 @@ export const metadata: Metadata = {
   description:
     "SEAR case study: Building karavanyapi.com from scratch with Next.js App Router, multi-layer JSON-LD Schema, AI crawler policies, interactive 3-step WhatsApp quote calculator, and fixing a live SSR hydration heading bug.",
   alternates: { canonical: "/work/karavan-yapi" },
+  openGraph: {
+    type: "article",
+    url: `${SITE_URL}/work/karavan-yapi`,
+    title: "Karavan Yapi: Production Next.js Website, Technical SEO/GEO & CRO Funnel",
+    description:
+      "SEAR case study: Building karavanyapi.com with Next.js App Router SSR, 6-layer JSON-LD Schema, AI crawler policies, and a live hydration heading fix.",
+  },
 };
 
 export default function KaravanYapiCaseStudyPage() {

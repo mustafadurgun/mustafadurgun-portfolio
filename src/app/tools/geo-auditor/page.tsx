@@ -10,6 +10,13 @@ export const metadata: Metadata = {
   description:
     "Test any public URL in 3 seconds: check uncompressed HTML size against Googlebot's 2 MB cap, raw-HTML retrievability for non-JS AI bots (OAI-SearchBot, Claude-SearchBot, PerplexityBot), JSON-LD entities, and RFC 9309 robots.txt rules.",
   alternates: { canonical: "/tools/geo-auditor" },
+  openGraph: {
+    type: "website",
+    url: `${SITE_URL}/tools/geo-auditor`,
+    title: "Free AI Crawler Retrievability & Googlebot 2 MB HTML Limit Auditor",
+    description:
+      "Deterministic 1-click audit checking uncompressed HTML against Googlebot's 2 MB cap, non-JS AI bot visibility, JSON-LD entities, and RFC 9309 robots.txt across 11 crawlers.",
+  },
 };
 
 export default async function GeoAuditorPage({
