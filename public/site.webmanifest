@@ -1,0 +1,20 @@
+{
+  "name": "Mustafa Durgun — Technical SEO, GEO & Growth Portfolio",
+  "short_name": "Mustafa Durgun",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#111315",
+  "theme_color": "#FAF9F6",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/apple-icon",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
