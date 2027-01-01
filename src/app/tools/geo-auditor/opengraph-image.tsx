@@ -39,11 +39,11 @@ export default function GeoAuditorOgImage() {
               height="48"
             >
               <rect width="64" height="64" rx="14" fill="#1B1F24" />
-              <path fill="#FAF9F6" d="M7 48L15 16H21.5L13.5 48H7Z" />
-              <path fill="#FAF9F6" d="M17.5 48L25.5 16H32L24 48H17.5Z" />
+              <path fill="#FAF9F6" d="M7.0 46L18.2 18H24.4L13.2 46H7.0Z" />
+              <path fill="#FAF9F6" d="M17.0 46L28.2 18H34.4L23.2 46H17.0Z" />
               <path
                 fill="#4DA3FF"
-                d="M36 16H42C51.4 16 56.8 21.8 56.8 32C56.8 42.2 51.4 48 42 48H29.5V43.2L35.2 27.6V42H41.6C47.2 42 50.4 38.4 50.4 32C50.4 25.6 47.2 22 41.6 22H34.5L36 16Z"
+                d="M37.4 18H42.2C51.1 18 56.8 23.4 56.8 32C56.8 40.6 51.1 46 42.2 46H29.4V42.4L35.8 26.4V40.6H41.9C47.3 40.6 50.6 37.3 50.6 32C50.6 26.7 47.3 23.4 41.9 23.4H35.24L37.4 18Z"
               />
             </svg>
             <span style={{ fontSize: 22, fontWeight: 700, color: "#FAF9F6" }}>

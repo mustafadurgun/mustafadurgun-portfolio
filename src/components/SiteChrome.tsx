@@ -12,21 +12,16 @@ export function JsonLd({ data }: { data: Record<string, unknown> }) {
 
 export function BrandMark({ className = "h-8 w-8 shrink-0" }: { className?: string }) {
   return (
-    <svg
-      xmlns="http://www.w3.org/2000/svg"
-      viewBox="0 0 64 64"
-      shapeRendering="geometricPrecision"
+    <img
+      src="/logo-32.png?v=7"
+      srcSet="/logo-32.png?v=7 1x, /logo-64.png?v=7 2x, /logo-96.png?v=7 3x"
+      alt=""
+      width={32}
+      height={32}
+      decoding="async"
       className={className}
       aria-hidden="true"
-    >
-      <rect width="64" height="64" rx="14" fill="#111315" />
-      <path fill="#FAF9F6" d="M7 48L15 16H21.5L13.5 48H7Z" />
-      <path fill="#FAF9F6" d="M17.5 48L25.5 16H32L24 48H17.5Z" />
-      <path
-        fill="#4DA3FF"
-        d="M36 16H42C51.4 16 56.8 21.8 56.8 32C56.8 42.2 51.4 48 42 48H29.5V43.2L35.2 27.6V42H41.6C47.2 42 50.4 38.4 50.4 32C50.4 25.6 47.2 22 41.6 22H34.5L36 16Z"
-      />
-    </svg>
+    />
   );
 }
 
