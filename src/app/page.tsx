@@ -123,7 +123,7 @@ export default function HomePage() {
           <div className="mt-8 flex flex-wrap items-center gap-3">
             <Link
               href="/tools/geo-auditor"
-              className="inline-flex items-center gap-2 rounded-lg bg-[#111315] px-5 py-3 text-sm font-semibold text-[#faf9f6] transition-colors hover:bg-[#2a2f35]"
+              className="inline-flex items-center gap-2 rounded-lg bg-[#0066cc] px-5 py-3 text-sm font-semibold text-white transition-[background-color,transform] duration-150 ease-[cubic-bezier(0.23,1,0.32,1)] hover:bg-[#0052a3] active:scale-[0.97]"
             >
               <Radar className="h-4 w-4" aria-hidden="true" />
               Test My Live GEO Auditor
@@ -131,7 +131,7 @@ export default function HomePage() {
             </Link>
             <Link
               href="#work"
-              className="inline-flex items-center gap-2 rounded-lg border border-[#d6d2c7] bg-white px-5 py-3 text-sm font-semibold text-[#111315] transition-colors hover:border-[#111315]"
+              className="inline-flex items-center gap-2 rounded-lg border border-[#d6d2c7] bg-white px-5 py-3 text-sm font-semibold text-[#111315] transition-[border-color,color,transform] duration-150 ease-[cubic-bezier(0.23,1,0.32,1)] hover:border-[#0066cc] hover:text-[#0066cc] active:scale-[0.97]"
             >
               Read 3 SEAR Case Studies
             </Link>
@@ -139,7 +139,7 @@ export default function HomePage() {
               href={PERSON.liveClientBuild}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 px-3 py-3 text-sm font-medium text-[#111315] underline decoration-[#cbd5e1] underline-offset-4 hover:decoration-[#111315]"
+              className="inline-flex items-center gap-1.5 px-3 py-3 text-sm font-semibold text-[#0066cc] transition-colors duration-150 hover:text-[#004c99] hover:underline hover:underline-offset-4"
             >
               Live Client Build: karavanyapi.com
               <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
@@ -191,7 +191,7 @@ export default function HomePage() {
                   href={PERSON.efSetCertUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="mt-0.5 inline-flex items-center gap-0.5 text-xs text-[#59626c] underline decoration-[#cbd5e1] underline-offset-2 hover:text-[#111315]"
+                  className="mt-0.5 inline-flex items-center gap-0.5 text-xs font-medium text-[#0066cc] transition-colors duration-150 hover:text-[#004c99] hover:underline hover:underline-offset-2"
                 >
                   63/100 · C2 Listening
                   <ArrowUpRight className="h-3 w-3" aria-hidden="true" />
@@ -206,7 +206,7 @@ export default function HomePage() {
       <section className="border-b border-[#e4e1d9] bg-[#111315] text-[#faf9f6]">
         <div className="mx-auto flex max-w-5xl flex-col gap-6 px-5 py-10 sm:flex-row sm:items-center sm:justify-between sm:px-8">
           <div className="max-w-2xl">
-            <p className="font-mono text-xs font-semibold uppercase tracking-wider text-[#c8c3b8]">
+            <p className="font-mono text-xs font-semibold uppercase tracking-wider text-[#4da3ff]">
               Live Deterministic Tool · No Cloning Required
             </p>
             <h2 className="mt-2 font-[family-name:var(--font-jakarta)] text-xl font-bold sm:text-2xl">
@@ -220,7 +220,7 @@ export default function HomePage() {
           </div>
           <Link
             href="/tools/geo-auditor"
-            className="inline-flex shrink-0 items-center justify-center gap-2 rounded-lg bg-[#faf9f6] px-5 py-3 text-sm font-bold text-[#111315] transition-colors hover:bg-[#e7e4dc]"
+            className="inline-flex shrink-0 items-center justify-center gap-2 rounded-lg bg-[#0071e3] px-5 py-3 text-sm font-bold text-white transition-[background-color,transform] duration-150 ease-[cubic-bezier(0.23,1,0.32,1)] hover:bg-[#1a82eb] active:scale-[0.97]"
           >
             Run a Free Audit
             <ArrowRight className="h-4 w-4" aria-hidden="true" />
@@ -248,14 +248,14 @@ export default function HomePage() {
             {CASE_STUDIES.map((cs) => (
               <article
                 key={cs.slug}
-                className="group rounded-2xl border border-[#e4e1d9] bg-white p-6 transition-colors hover:border-[#111315] sm:p-8"
+                className="group rounded-2xl border border-[#e4e1d9] bg-white p-6 transition-colors duration-150 hover:border-[#0066cc]/60 sm:p-8"
               >
                 <div className="flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between">
                   <div className="max-w-2xl">
                     <span className="inline-block rounded-md bg-[#f3f1ec] px-2.5 py-1 font-mono text-[11px] font-semibold text-[#374151]">
                       {cs.tag}
                     </span>
-                    <h3 className="mt-3 font-[family-name:var(--font-jakarta)] text-xl font-bold text-[#111315] group-hover:underline group-hover:decoration-[#cbd5e1] group-hover:underline-offset-4">
+                    <h3 className="mt-3 font-[family-name:var(--font-jakarta)] text-xl font-bold text-[#111315] transition-colors duration-150 group-hover:text-[#0066cc]">
                       <Link href={cs.slug}>{cs.title}</Link>
                     </h3>
                   </div>
@@ -288,10 +288,10 @@ export default function HomePage() {
                 <div className="mt-5">
                   <Link
                     href={cs.slug}
-                    className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#111315] underline decoration-[#cbd5e1] underline-offset-4 hover:decoration-[#111315]"
+                    className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#0066cc] transition-colors duration-150 hover:text-[#004c99] hover:underline hover:underline-offset-4"
                   >
                     Read full SEAR case study
-                    <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                    <ArrowRight className="h-4 w-4 transition-transform duration-150 ease-[cubic-bezier(0.23,1,0.32,1)] group-hover:translate-x-0.5" aria-hidden="true" />
                   </Link>
                 </div>
               </article>
@@ -318,9 +318,9 @@ export default function HomePage() {
             </div>
             <Link
               href="/benchmarks"
-              className="inline-flex shrink-0 items-center gap-1.5 rounded-lg border border-[#d6d2c7] bg-[#faf9f6] px-4 py-2.5 text-xs font-semibold text-[#111315] transition-colors hover:border-[#111315]"
+              className="inline-flex shrink-0 items-center gap-1.5 rounded-lg border border-[#0066cc]/30 bg-[#eef5ff] px-4 py-2.5 text-xs font-semibold text-[#0066cc] transition-[background-color,border-color,transform] duration-150 ease-[cubic-bezier(0.23,1,0.32,1)] hover:border-[#0066cc] hover:bg-[#dcebff] active:scale-[0.97]"
             >
-              <BookOpen className="h-4 w-4 text-[#111315]" aria-hidden="true" />
+              <BookOpen className="h-4 w-4 text-[#0066cc]" aria-hidden="true" />
               Browse all 25 benchmarks
               <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
             </Link>
@@ -332,7 +332,7 @@ export default function HomePage() {
               return (
                 <div
                   key={cluster.id}
-                  className="flex flex-col justify-between rounded-xl border border-[#e4e1d9] bg-[#faf9f6] p-4"
+                  className="group flex flex-col justify-between rounded-xl border border-[#e4e1d9] bg-[#faf9f6] p-4 transition-colors duration-150 hover:border-[#0066cc]/50"
                 >
                   <div>
                     <span className="font-mono text-[11px] font-semibold text-[#59626c]">
@@ -341,7 +341,7 @@ export default function HomePage() {
                     <h3 className="mt-1 font-[family-name:var(--font-jakarta)] text-sm font-bold text-[#111315]">
                       <Link
                         href={`/benchmarks#${cluster.id}`}
-                        className="hover:underline"
+                        className="transition-colors duration-150 hover:text-[#0066cc]"
                       >
                         {cluster.shortName}
                       </Link>
@@ -350,7 +350,7 @@ export default function HomePage() {
                       e.g.{" "}
                       <Link
                         href={`/benchmarks/${firstItem.slug}`}
-                        className="font-medium text-[#111315] underline decoration-[#cbd5e1] underline-offset-2 hover:decoration-[#111315]"
+                        className="font-medium text-[#0066cc] hover:text-[#004c99] hover:underline hover:underline-offset-2"
                       >
                         {firstItem.badge}
                       </Link>
@@ -358,10 +358,10 @@ export default function HomePage() {
                   </div>
                   <Link
                     href={`/benchmarks#${cluster.id}`}
-                    className="mt-4 inline-flex items-center gap-1 text-xs font-semibold text-[#111315] hover:underline"
+                    className="mt-4 inline-flex items-center gap-1 text-xs font-semibold text-[#0066cc] transition-colors duration-150 hover:text-[#004c99] hover:underline hover:underline-offset-4"
                   >
                     Explore cluster
-                    <ArrowRight className="h-3 w-3" aria-hidden="true" />
+                    <ArrowRight className="h-3 w-3 transition-transform duration-150 ease-[cubic-bezier(0.23,1,0.32,1)] group-hover:translate-x-0.5" aria-hidden="true" />
                   </Link>
                 </div>
               );
@@ -443,33 +443,33 @@ export default function HomePage() {
                 href="/cv/Mustafa_Durgun_CV_Technical_SEO_GEO.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center justify-between rounded-xl border border-[#d6d2c7] bg-white px-4 py-3.5 text-sm font-semibold text-[#111315] transition-colors hover:border-[#111315]"
+                className="group flex items-center justify-between rounded-xl border border-[#d6d2c7] bg-white px-4 py-3.5 text-sm font-semibold text-[#111315] transition-[border-color,color,transform] duration-150 ease-[cubic-bezier(0.23,1,0.32,1)] hover:border-[#0066cc] hover:text-[#0066cc] active:scale-[0.98]"
               >
                 <span className="flex items-center gap-2.5">
-                  <FileText className="h-4 w-4 text-[#111315]" aria-hidden="true" />
+                  <FileText className="h-4 w-4 text-[#0066cc]" aria-hidden="true" />
                   CV — Technical SEO &amp; GEO Specialist (PDF)
                 </span>
-                <Download className="h-4 w-4 text-[#59626c]" aria-hidden="true" />
+                <Download className="h-4 w-4 text-[#0066cc]" aria-hidden="true" />
               </a>
 
               <a
                 href="/cv/Mustafa_Durgun_CV_Growth_CRO_AI.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center justify-between rounded-xl border border-[#d6d2c7] bg-white px-4 py-3.5 text-sm font-semibold text-[#111315] transition-colors hover:border-[#111315]"
+                className="group flex items-center justify-between rounded-xl border border-[#d6d2c7] bg-white px-4 py-3.5 text-sm font-semibold text-[#111315] transition-[border-color,color,transform] duration-150 ease-[cubic-bezier(0.23,1,0.32,1)] hover:border-[#0066cc] hover:text-[#0066cc] active:scale-[0.98]"
               >
                 <span className="flex items-center gap-2.5">
-                  <FileText className="h-4 w-4 text-[#111315]" aria-hidden="true" />
+                  <FileText className="h-4 w-4 text-[#0066cc]" aria-hidden="true" />
                   CV — Growth Marketer &amp; AI-Native CRO (PDF)
                 </span>
-                <Download className="h-4 w-4 text-[#59626c]" aria-hidden="true" />
+                <Download className="h-4 w-4 text-[#0066cc]" aria-hidden="true" />
               </a>
             </div>
 
             <div className="mt-6 flex flex-wrap gap-3">
               <a
                 href={`mailto:${PERSON.email}`}
-                className="inline-flex items-center gap-2 rounded-lg bg-[#111315] px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#2a2f35]"
+                className="inline-flex items-center gap-2 rounded-lg bg-[#0066cc] px-4 py-2.5 text-sm font-semibold text-white transition-[background-color,transform] duration-150 ease-[cubic-bezier(0.23,1,0.32,1)] hover:bg-[#0052a3] active:scale-[0.97]"
               >
                 <Mail className="h-4 w-4" aria-hidden="true" />
                 {PERSON.email}
@@ -478,7 +478,7 @@ export default function HomePage() {
                 href={PERSON.linkedin}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 rounded-lg border border-[#d6d2c7] bg-white px-4 py-2.5 text-sm font-semibold text-[#111315] hover:border-[#111315]"
+                className="inline-flex items-center gap-1.5 rounded-lg border border-[#d6d2c7] bg-white px-4 py-2.5 text-sm font-semibold text-[#0066cc] transition-[border-color,background-color,transform] duration-150 ease-[cubic-bezier(0.23,1,0.32,1)] hover:border-[#0066cc] hover:bg-[#eef5ff] active:scale-[0.97]"
               >
                 LinkedIn Profile
                 <ArrowUpRight className="h-4 w-4" aria-hidden="true" />

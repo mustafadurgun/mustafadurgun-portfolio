@@ -13,8 +13,12 @@
   --ink: #111315;
   --ink-secondary: #475059;
   --border: #e4e1d9;
-  --accent: #111315;
-  --accent-soft: #f0eee9;
+  /* Apple-inspired Precision Cobalt Blue — strictly reserved for interactive action & wayfinding */
+  --action: #0066cc;
+  --action-hover: #0052a3;
+  --action-soft: #eef5ff;
+  --action-dark: #4da3ff;
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
 }
 
 html {
@@ -25,7 +29,7 @@ html {
 body {
   background-color: var(--bg);
   color: var(--ink);
-  caret-color: var(--ink);
+  caret-color: var(--action);
   font-feature-settings: "cv02", "cv03", "cv04", "cv11";
   overflow-wrap: break-word;
 }
@@ -45,11 +49,23 @@ input {
 }
 
 :focus-visible {
-  outline: 2px solid var(--ink);
+  outline: 2px solid var(--action);
   outline-offset: 2px;
 }
 
 ::selection {
-  background-color: #111315;
-  color: #faf9f6;
+  background-color: #dbeafe;
+  color: #0b2545;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
 }

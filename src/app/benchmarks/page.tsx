@@ -100,7 +100,7 @@ export default function BenchmarksHubPage() {
               <a
                 key={cluster.id}
                 href={`#${cluster.id}`}
-                className="rounded-full border border-[#d6d2c7] bg-[#faf9f6] px-3.5 py-1.5 text-xs font-semibold text-[#111315] transition-colors hover:border-[#111315] hover:bg-[#111315] hover:text-[#faf9f6]"
+                className="rounded-full border border-[#0066cc]/25 bg-[#eef5ff] px-3.5 py-1.5 text-xs font-semibold text-[#0066cc] transition-[background-color,border-color,color,transform] duration-150 ease-[cubic-bezier(0.23,1,0.32,1)] hover:border-[#0066cc] hover:bg-[#0066cc] hover:text-white active:scale-[0.97]"
               >
                 {cluster.shortName} (5)
               </a>
@@ -132,7 +132,7 @@ export default function BenchmarksHubPage() {
                 {items.map((item) => (
                   <article
                     key={item.slug}
-                    className="group flex flex-col justify-between rounded-2xl border border-[#e4e1d9] bg-white p-5 transition-colors hover:border-[#111315]"
+                    className="group flex flex-col justify-between rounded-2xl border border-[#e4e1d9] bg-white p-5 transition-colors duration-150 hover:border-[#0066cc]/60"
                   >
                     <div>
                       <div className="flex flex-wrap items-center justify-between gap-2">
@@ -146,7 +146,7 @@ export default function BenchmarksHubPage() {
                         </span>
                       </div>
 
-                      <h3 className="mt-3 font-[family-name:var(--font-jakarta)] text-base font-bold leading-snug text-[#111315] group-hover:underline group-hover:decoration-[#cbd5e1] group-hover:underline-offset-4">
+                      <h3 className="mt-3 font-[family-name:var(--font-jakarta)] text-base font-bold leading-snug text-[#111315] transition-colors duration-150 group-hover:text-[#0066cc]">
                         <Link href={`/benchmarks/${item.slug}`}>
                           {item.title}
                         </Link>
@@ -164,7 +164,7 @@ export default function BenchmarksHubPage() {
                       <Link
                         href={`/benchmarks/${item.slug}`}
                         aria-label={`Read benchmark: ${item.title}`}
-                        className="inline-flex items-center gap-1 text-xs font-semibold text-[#111315] hover:underline"
+                        className="inline-flex items-center gap-1 text-xs font-semibold text-[#0066cc] transition-colors duration-150 hover:text-[#004c99] hover:underline hover:underline-offset-4"
                       >
                         Read guide
                         <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
@@ -191,7 +191,7 @@ export default function BenchmarksHubPage() {
           </div>
           <Link
             href="/tools/geo-auditor"
-            className="mt-5 inline-flex shrink-0 items-center justify-center gap-2 rounded-lg bg-[#faf9f6] px-5 py-3 text-sm font-bold text-[#111315] transition-colors hover:bg-[#e7e4dc] sm:mt-0"
+            className="mt-5 inline-flex shrink-0 items-center justify-center gap-2 rounded-lg bg-[#0071e3] px-5 py-3 text-sm font-bold text-white transition-[background-color,transform] duration-150 ease-[cubic-bezier(0.23,1,0.32,1)] hover:bg-[#1a82eb] active:scale-[0.97] sm:mt-0"
           >
             <Radar className="h-4 w-4" aria-hidden="true" />
             Launch GEO Auditor

@@ -52,7 +52,7 @@ export default function KaravanYapiCaseStudyPage() {
 
       <Link
         href="/#work"
-        className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#111315] hover:underline"
+        className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#0066cc] hover:text-[#004c99] hover:underline"
       >
         <ArrowLeft className="h-3.5 w-3.5" aria-hidden="true" />
         Back to all case studies
@@ -72,7 +72,7 @@ export default function KaravanYapiCaseStudyPage() {
             href="https://karavanyapi.com/"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-1 font-semibold text-[#111315] underline decoration-[#cbd5e1] underline-offset-4 hover:decoration-[#111315]"
+            className="inline-flex items-center gap-1 font-semibold text-[#0066cc] hover:text-[#004c99] hover:underline hover:underline-offset-4"
           >
             Inspect live site: karavanyapi.com
             <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
@@ -192,7 +192,7 @@ export default function KaravanYapiCaseStudyPage() {
             <strong>Fix:</strong> Refactored the deferred sections to render directly in server
             HTML so 100% of pricing tiers, headings, technical specs, and FAQs exist in initial
             raw HTML—verifiable via <code>View Source</code> or my live{" "}
-            <Link href="/tools/geo-auditor" className="font-semibold text-[#111315] underline">
+            <Link href="/tools/geo-auditor" className="font-semibold text-[#0066cc] hover:text-[#004c99] underline underline-offset-2">
               GEO Auditor tool
             </Link>
             .
@@ -243,14 +243,14 @@ export default function KaravanYapiCaseStudyPage() {
       <footer className="mt-12 flex flex-wrap items-center justify-between gap-4 border-t border-[#e4e1d9] pt-8">
         <Link
           href="/work/geo-auditor-architecture"
-          className="inline-flex items-center gap-2 text-sm font-semibold text-[#111315] underline decoration-[#cbd5e1] underline-offset-4 hover:decoration-[#111315]"
+          className="inline-flex items-center gap-2 text-sm font-semibold text-[#0066cc] hover:text-[#004c99] hover:underline hover:underline-offset-4"
         >
           Next Case Study: AI Crawler &amp; 2 MB HTML Auditor Architecture
           <ArrowRight className="h-4 w-4" aria-hidden="true" />
         </Link>
         <Link
           href="/tools/geo-auditor?url=https%3A%2F%2Fkaravanyapi.com%2F"
-          className="rounded-lg bg-[#111315] px-4 py-2 text-xs font-semibold text-white transition-colors hover:bg-[#2a2f35]"
+          className="rounded-lg bg-[#0066cc] px-4 py-2 text-xs font-semibold text-white transition-[background-color,transform] duration-150 ease-[cubic-bezier(0.23,1,0.32,1)] hover:bg-[#0052a3] active:scale-[0.97]"
         >
           Audit karavanyapi.com Live
         </Link>

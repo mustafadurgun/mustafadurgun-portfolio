@@ -21,7 +21,7 @@ export default function OpenGraphImage() {
           backgroundColor: "#FAF9F6",
           padding: "56px 64px",
           color: "#111315",
-          borderTop: "12px solid #111315",
+          borderTop: "12px solid #0066CC",
         }}
       >
         {/* Top Brand Row */}
@@ -40,10 +40,13 @@ export default function OpenGraphImage() {
               height="52"
             >
               <rect width="64" height="64" rx="14" fill="#111315" />
-              <path fill="#FAF9F6" d="M7.5 46L18.7 18H25.1L13.9 46H7.5Z" />
               <path
                 fill="#FAF9F6"
-                d="M17.9 46L29.1 18H41.8C50.8 18 56.5 23.4 56.5 32C56.5 40.6 50.8 46 41.8 46H29.7V42.5L36.0 26.8V40.6H41.5C47.0 40.6 50.3 37.3 50.3 32C50.3 26.7 47.0 23.4 41.5 23.4H33.34L24.3 46H17.9Z"
+                d="M7.5 46.5L14.7 17.5H21.2L24.5 29.8L30.8 17.5H37.2L30.0 46.5H24.2L28.8 28.0L23.5 38.2H20.8L18.2 28.0L13.6 46.5H7.5Z"
+              />
+              <path
+                fill="#4DA3FF"
+                d="M40.8 17.5H45.2C53.6 17.5 57.6 23.0 55.5 32.0C53.4 41.0 46.8 46.5 38.2 46.5H33.6L35.0 40.9H39.0C44.5 40.9 48.3 37.5 49.5 32.0C50.7 26.5 48.2 23.1 43.2 23.1H39.4L40.8 17.5Z"
               />
             </svg>
             <div style={{ display: "flex", flexDirection: "column" }}>
@@ -61,8 +64,8 @@ export default function OpenGraphImage() {
               display: "flex",
               alignItems: "center",
               gap: 10,
-              backgroundColor: "#111315",
-              color: "#FAF9F6",
+              backgroundColor: "#0066CC",
+              color: "#FFFFFF",
               borderRadius: 999,
               padding: "10px 22px",
               fontSize: 16,
@@ -134,7 +137,7 @@ export default function OpenGraphImage() {
                   marginTop: 6,
                   fontSize: 20,
                   fontWeight: 800,
-                  color: "#111315",
+                  color: "#0066CC",
                 }}
               >
                 {item.value}

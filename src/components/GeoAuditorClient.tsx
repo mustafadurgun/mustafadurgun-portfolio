@@ -102,12 +102,12 @@ export default function GeoAuditorClient({ initialUrl }: { initialUrl?: string }
             value={url}
             onChange={(e) => setUrl(e.target.value)}
             placeholder="https://yourstartup.com/pricing"
-            className="w-full rounded-lg border border-[#d6d2c7] bg-[#faf9f6] px-4 py-3 font-mono text-sm text-[#111315] outline-none transition-colors focus:border-[#111315] focus:bg-white"
+            className="w-full rounded-lg border border-[#d6d2c7] bg-[#faf9f6] px-4 py-3 font-mono text-sm text-[#111315] outline-none transition-colors duration-150 focus:border-[#0066cc] focus:bg-white"
           />
           <button
             type="submit"
             disabled={loading}
-            className="inline-flex shrink-0 items-center justify-center gap-2 rounded-lg bg-[#111315] px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#2a2f35] disabled:opacity-60"
+            className="inline-flex shrink-0 items-center justify-center gap-2 rounded-lg bg-[#0066cc] px-6 py-3 text-sm font-semibold text-white transition-[background-color,transform] duration-150 ease-[cubic-bezier(0.23,1,0.32,1)] hover:bg-[#0052a3] active:scale-[0.97] disabled:opacity-60"
           >
             {loading ? (
               <>
@@ -131,7 +131,7 @@ export default function GeoAuditorClient({ initialUrl }: { initialUrl?: string }
               type="button"
               disabled={loading}
               onClick={() => void runAudit(p.url)}
-              className="rounded-full border border-[#e4e1d9] bg-[#faf9f6] px-3 py-1 text-xs font-medium text-[#374151] transition-colors hover:border-[#111315] hover:text-[#111315] disabled:opacity-50"
+              className="rounded-full border border-[#d6d2c7] bg-[#faf9f6] px-3 py-1 text-xs font-medium text-[#0066cc] transition-[border-color,background-color,transform] duration-150 ease-[cubic-bezier(0.23,1,0.32,1)] hover:border-[#0066cc] hover:bg-[#eef5ff] active:scale-[0.97] disabled:opacity-50"
             >
               {p.label}
             </button>
@@ -181,7 +181,7 @@ export default function GeoAuditorClient({ initialUrl }: { initialUrl?: string }
                 <button
                   type="button"
                   onClick={handleCopyMarkdown}
-                  className="inline-flex items-center gap-1.5 rounded-lg border border-[#d6d2c7] bg-[#faf9f6] px-3.5 py-2.5 text-xs font-semibold text-[#111315] transition-colors hover:border-[#111315]"
+                  className="inline-flex items-center gap-1.5 rounded-lg border border-[#0066cc]/30 bg-[#eef5ff] px-3.5 py-2.5 text-xs font-semibold text-[#0066cc] transition-[border-color,background-color,transform] duration-150 ease-[cubic-bezier(0.23,1,0.32,1)] hover:border-[#0066cc] hover:bg-[#dcebff] active:scale-[0.97]"
                 >
                   {copied ? (
                     <>

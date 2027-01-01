@@ -61,7 +61,7 @@ export default async function GeoAuditorPage({
 
       <Link
         href="/"
-        className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#111315] hover:underline"
+        className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#0066cc] hover:text-[#004c99] hover:underline"
       >
         <ArrowLeft className="h-3.5 w-3.5" aria-hidden="true" />
         Back to Portfolio

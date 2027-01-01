@@ -19,10 +19,13 @@ export function BrandMark({ className = "h-7 w-7 shrink-0" }: { className?: stri
       aria-hidden="true"
     >
       <rect width="64" height="64" rx="14" fill="#111315" />
-      <path fill="#FAF9F6" d="M7.5 46L18.7 18H25.1L13.9 46H7.5Z" />
       <path
         fill="#FAF9F6"
-        d="M17.9 46L29.1 18H41.8C50.8 18 56.5 23.4 56.5 32C56.5 40.6 50.8 46 41.8 46H29.7V42.5L36.0 26.8V40.6H41.5C47.0 40.6 50.3 37.3 50.3 32C50.3 26.7 47.0 23.4 41.5 23.4H33.34L24.3 46H17.9Z"
+        d="M7.5 46.5L14.7 17.5H21.2L24.5 29.8L30.8 17.5H37.2L30.0 46.5H24.2L28.8 28.0L23.5 38.2H20.8L18.2 28.0L13.6 46.5H7.5Z"
+      />
+      <path
+        fill="#4DA3FF"
+        d="M40.8 17.5H45.2C53.6 17.5 57.6 23.0 55.5 32.0C53.4 41.0 46.8 46.5 38.2 46.5H33.6L35.0 40.9H39.0C44.5 40.9 48.3 37.5 49.5 32.0C50.7 26.5 48.2 23.1 43.2 23.1H39.4L40.8 17.5Z"
       />
     </svg>
   );
@@ -30,11 +33,11 @@ export function BrandMark({ className = "h-7 w-7 shrink-0" }: { className?: stri
 
 export function Navbar() {
   return (
-    <header className="sticky top-0 z-40 border-b border-[#e4e1d9] bg-[#faf9f6]/92 backdrop-blur-md">
+    <header className="sticky top-0 z-40 border-b border-[#e4e1d9]/90 bg-[#faf9f6]/85 backdrop-blur-xl backdrop-saturate-150">
       <div className="mx-auto flex max-w-5xl items-center justify-between gap-2 px-4 py-3 sm:gap-3 sm:px-8 sm:py-3.5">
         <Link
           href="/"
-          className="flex shrink-0 items-center gap-2 text-sm font-semibold tracking-tight text-[#111315] sm:gap-2.5"
+          className="flex shrink-0 items-center gap-2 text-sm font-semibold tracking-tight text-[#111315] transition-opacity duration-150 hover:opacity-85 sm:gap-2.5"
         >
           <BrandMark />
           <span className="font-[family-name:var(--font-jakarta)] text-sm font-bold sm:text-[15px]">
@@ -48,29 +51,29 @@ export function Navbar() {
         >
           <Link
             href="/#work"
-            className="hidden text-sm font-medium text-[#475059] transition-colors hover:text-[#111315] sm:inline-block"
+            className="hidden text-sm font-medium text-[#475059] transition-colors duration-150 hover:text-[#0066cc] sm:inline-block"
           >
             Work
           </Link>
           <Link
             href="/benchmarks"
-            className="py-1 text-xs font-medium text-[#475059] transition-colors hover:text-[#111315] sm:text-sm"
+            className="py-1 text-xs font-medium text-[#475059] transition-colors duration-150 hover:text-[#0066cc] sm:text-sm"
           >
             Benchmarks
           </Link>
           <Link
             href="/tools/geo-auditor"
-            className="inline-flex items-center gap-1.5 whitespace-nowrap rounded-full bg-[#111315] px-2.5 py-1.5 text-[11px] font-semibold text-[#faf9f6] transition-colors hover:bg-[#2a2f35] sm:px-3.5 sm:py-1.5 sm:text-xs"
+            className="inline-flex items-center gap-1.5 whitespace-nowrap rounded-full bg-[#0066cc] px-2.5 py-1.5 text-[11px] font-semibold text-white transition-[background-color,transform] duration-150 ease-[cubic-bezier(0.23,1,0.32,1)] hover:bg-[#0052a3] active:scale-[0.97] sm:px-3.5 sm:py-1.5 sm:text-xs"
           >
             <span
-              className="h-1.5 w-1.5 rounded-full bg-[#faf9f6]"
+              className="h-1.5 w-1.5 rounded-full bg-white"
               aria-hidden="true"
             />
             GEO Auditor
           </Link>
           <Link
             href="/#contact"
-            className="hidden text-sm font-medium text-[#475059] transition-colors hover:text-[#111315] md:inline-block"
+            className="hidden text-sm font-medium text-[#475059] transition-colors duration-150 hover:text-[#0066cc] md:inline-block"
           >
             CV &amp; Contact
           </Link>
@@ -96,19 +99,19 @@ export function Footer() {
         <div className="flex flex-wrap items-center gap-4 text-xs font-medium">
           <Link
             href="/benchmarks"
-            className="text-[#111315] underline decoration-[#cbd5e1] underline-offset-4 hover:decoration-[#111315]"
+            className="text-[#0066cc] transition-colors duration-150 hover:text-[#004c99] hover:underline hover:underline-offset-4"
           >
             25 SEO/GEO Benchmarks
           </Link>
           <Link
             href="/tools/geo-auditor"
-            className="text-[#111315] underline decoration-[#cbd5e1] underline-offset-4 hover:decoration-[#111315]"
+            className="text-[#0066cc] transition-colors duration-150 hover:text-[#004c99] hover:underline hover:underline-offset-4"
           >
             GEO Auditor
           </Link>
           <a
             href={`mailto:${PERSON.email}`}
-            className="text-[#111315] underline decoration-[#cbd5e1] underline-offset-4 hover:decoration-[#111315]"
+            className="text-[#0066cc] transition-colors duration-150 hover:text-[#004c99] hover:underline hover:underline-offset-4"
           >
             {PERSON.email}
           </a>
@@ -116,7 +119,7 @@ export function Footer() {
             href={PERSON.linkedin}
             target="_blank"
             rel="noopener noreferrer"
-            className="text-[#111315] underline decoration-[#cbd5e1] underline-offset-4 hover:decoration-[#111315]"
+            className="text-[#0066cc] transition-colors duration-150 hover:text-[#004c99] hover:underline hover:underline-offset-4"
           >
             LinkedIn
           </a>
@@ -124,7 +127,7 @@ export function Footer() {
             href={PERSON.github}
             target="_blank"
             rel="noopener noreferrer"
-            className="text-[#111315] underline decoration-[#cbd5e1] underline-offset-4 hover:decoration-[#111315]"
+            className="text-[#0066cc] transition-colors duration-150 hover:text-[#004c99] hover:underline hover:underline-offset-4"
           >
             GitHub
           </a>
@@ -132,7 +135,7 @@ export function Footer() {
             href={PERSON.liveClientBuild}
             target="_blank"
             rel="noopener noreferrer"
-            className="text-[#111315] underline decoration-[#cbd5e1] underline-offset-4 hover:decoration-[#111315]"
+            className="text-[#0066cc] transition-colors duration-150 hover:text-[#004c99] hover:underline hover:underline-offset-4"
           >
             karavanyapi.com
           </a>

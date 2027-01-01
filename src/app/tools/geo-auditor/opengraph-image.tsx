@@ -21,7 +21,7 @@ export default function GeoAuditorOgImage() {
           backgroundColor: "#111315",
           padding: "56px 64px",
           color: "#FAF9F6",
-          borderTop: "12px solid #FAF9F6",
+          borderTop: "12px solid #4DA3FF",
         }}
       >
         <div
@@ -38,11 +38,14 @@ export default function GeoAuditorOgImage() {
               width="48"
               height="48"
             >
-              <rect width="64" height="64" rx="14" fill="#FAF9F6" />
-              <path fill="#111315" d="M7.5 46L18.7 18H25.1L13.9 46H7.5Z" />
+              <rect width="64" height="64" rx="14" fill="#1B1F24" />
               <path
-                fill="#111315"
-                d="M17.9 46L29.1 18H41.8C50.8 18 56.5 23.4 56.5 32C56.5 40.6 50.8 46 41.8 46H29.7V42.5L36.0 26.8V40.6H41.5C47.0 40.6 50.3 37.3 50.3 32C50.3 26.7 47.0 23.4 41.5 23.4H33.34L24.3 46H17.9Z"
+                fill="#FAF9F6"
+                d="M7.5 46.5L14.7 17.5H21.2L24.5 29.8L30.8 17.5H37.2L30.0 46.5H24.2L28.8 28.0L23.5 38.2H20.8L18.2 28.0L13.6 46.5H7.5Z"
+              />
+              <path
+                fill="#4DA3FF"
+                d="M40.8 17.5H45.2C53.6 17.5 57.6 23.0 55.5 32.0C53.4 41.0 46.8 46.5 38.2 46.5H33.6L35.0 40.9H39.0C44.5 40.9 48.3 37.5 49.5 32.0C50.7 26.5 48.2 23.1 43.2 23.1H39.4L40.8 17.5Z"
               />
             </svg>
             <span style={{ fontSize: 22, fontWeight: 700, color: "#FAF9F6" }}>
@@ -52,9 +55,9 @@ export default function GeoAuditorOgImage() {
 
           <div
             style={{
-              border: "1px solid rgba(250, 249, 246, 0.35)",
-              backgroundColor: "rgba(250, 249, 246, 0.08)",
-              color: "#FAF9F6",
+              border: "1px solid #4DA3FF",
+              backgroundColor: "rgba(77, 163, 255, 0.14)",
+              color: "#4DA3FF",
               borderRadius: 999,
               padding: "8px 18px",
               fontSize: 16,
@@ -124,7 +127,7 @@ export default function GeoAuditorOgImage() {
                   marginTop: 6,
                   fontSize: 20,
                   fontWeight: 800,
-                  color: "#FAF9F6",
+                  color: "#4DA3FF",
                 }}
               >
                 {item.value}

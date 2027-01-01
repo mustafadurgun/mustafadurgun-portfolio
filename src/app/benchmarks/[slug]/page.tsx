@@ -127,20 +127,20 @@ export default async function BenchmarkDetailPage({
         aria-label="Breadcrumb"
         className="flex flex-wrap items-center gap-2 text-xs text-[#59626c]"
       >
-        <Link href="/" className="hover:text-[#111315] hover:underline">
+        <Link href="/" className="text-[#0066cc] hover:underline">
           Home
         </Link>
         <span aria-hidden="true">/</span>
         <Link
           href="/benchmarks"
-          className="hover:text-[#111315] hover:underline"
+          className="text-[#0066cc] hover:underline"
         >
           Benchmarks
         </Link>
         <span aria-hidden="true">/</span>
         <Link
           href={`/benchmarks#${cluster.id}`}
-          className="font-medium text-[#111315] hover:underline"
+          className="font-medium text-[#0066cc] hover:underline"
         >
           {cluster.shortName}
         </Link>
@@ -165,8 +165,8 @@ export default async function BenchmarkDetailPage({
         </h1>
 
         {/* MODULAR GEO DIRECT ANSWER */}
-        <div className="mt-6 rounded-2xl border border-[#d6d2c7] bg-[#f3f1ec] p-5">
-          <p className="font-mono text-[11px] font-bold uppercase tracking-wider text-[#475059]">
+        <div className="mt-6 rounded-2xl border border-[#0066cc]/20 bg-[#eef5ff]/70 p-5">
+          <p className="font-mono text-[11px] font-bold uppercase tracking-wider text-[#0066cc]">
             Direct Engineering Answer
           </p>
           <p className="mt-2 text-sm leading-relaxed text-[#111315] sm:text-base">
@@ -245,7 +245,7 @@ export default async function BenchmarkDetailPage({
         <div className="mt-4 overflow-hidden rounded-2xl border border-[#1f2426] bg-[#111315] text-[#faf9f6]">
           <div className="flex items-center justify-between border-b border-white/10 px-4 py-2.5 font-mono text-xs text-[#cbd5e1]">
             <span>{benchmark.codeSnippet.label}</span>
-            <span className="uppercase text-[#d4d1c9]">
+            <span className="uppercase text-[#4da3ff]">
               {benchmark.codeSnippet.language}
             </span>
           </div>
@@ -269,7 +269,7 @@ export default async function BenchmarkDetailPage({
           </div>
           <Link
             href="/tools/geo-auditor"
-            className="inline-flex shrink-0 items-center justify-center gap-2 rounded-lg bg-[#111315] px-4 py-2.5 text-xs font-semibold text-[#faf9f6] transition-colors hover:bg-[#2a2f35]"
+            className="inline-flex shrink-0 items-center justify-center gap-2 rounded-lg bg-[#0066cc] px-4 py-2.5 text-xs font-semibold text-white transition-[background-color,transform] duration-150 ease-[cubic-bezier(0.23,1,0.32,1)] hover:bg-[#0052a3] active:scale-[0.97]"
           >
             <Radar className="h-4 w-4" aria-hidden="true" />
             Open Live GEO Auditor
@@ -279,7 +279,7 @@ export default async function BenchmarkDetailPage({
           <div className="mt-4 border-t border-[#f0ede6] pt-4">
             <Link
               href={benchmark.relatedCaseStudy.href}
-              className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#111315] underline decoration-[#cbd5e1] underline-offset-4 hover:decoration-[#111315]"
+              className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#0066cc] hover:text-[#004c99] hover:underline hover:underline-offset-4"
             >
               {benchmark.relatedCaseStudy.label}
               <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
@@ -318,9 +318,9 @@ export default async function BenchmarkDetailPage({
             <Link
               key={item.slug}
               href={`/benchmarks/${item.slug}`}
-              className="rounded-xl border border-[#e4e1d9] bg-white p-4 transition-colors hover:border-[#111315]"
+              className="group rounded-xl border border-[#e4e1d9] bg-white p-4 transition-colors duration-150 hover:border-[#0066cc]/60"
             >
-              <span className="font-mono text-[11px] font-semibold text-[#59626c]">
+              <span className="font-mono text-[11px] font-semibold text-[#0066cc]">
                 {item.badge}
               </span>
               <p className="mt-1 text-sm font-bold text-[#111315]">
@@ -339,7 +339,7 @@ export default async function BenchmarkDetailPage({
         {prevItem ? (
           <Link
             href={`/benchmarks/${prevItem.slug}`}
-            className="inline-flex items-center gap-2 text-xs font-semibold text-[#475059] hover:text-[#111315]"
+            className="inline-flex items-center gap-2 text-xs font-semibold text-[#0066cc] hover:text-[#004c99] hover:underline"
           >
             <ArrowLeft className="h-4 w-4 shrink-0" aria-hidden="true" />
             <span>{prevItem.title}</span>
@@ -347,7 +347,7 @@ export default async function BenchmarkDetailPage({
         ) : (
           <Link
             href="/benchmarks"
-            className="inline-flex items-center gap-2 text-xs font-semibold text-[#111315] hover:underline"
+            className="inline-flex items-center gap-2 text-xs font-semibold text-[#0066cc] hover:underline"
           >
             <ArrowLeft className="h-4 w-4 shrink-0" aria-hidden="true" />
             <span>All 25 Benchmarks</span>
@@ -357,7 +357,7 @@ export default async function BenchmarkDetailPage({
         {nextItem ? (
           <Link
             href={`/benchmarks/${nextItem.slug}`}
-            className="inline-flex items-center justify-end gap-2 text-xs font-semibold text-[#475059] hover:text-[#111315] sm:text-right"
+            className="inline-flex items-center justify-end gap-2 text-xs font-semibold text-[#0066cc] hover:text-[#004c99] hover:underline sm:text-right"
           >
             <span>{nextItem.title}</span>
             <ArrowRight className="h-4 w-4 shrink-0" aria-hidden="true" />
@@ -365,7 +365,7 @@ export default async function BenchmarkDetailPage({
         ) : (
           <Link
             href="/benchmarks"
-            className="inline-flex items-center gap-2 text-xs font-semibold text-[#111315] hover:underline"
+            className="inline-flex items-center gap-2 text-xs font-semibold text-[#0066cc] hover:underline"
           >
             <span>Back to Benchmarks Hub</span>
             <ArrowRight className="h-4 w-4 shrink-0" aria-hidden="true" />
