@@ -48,15 +48,15 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "/",
   },
-  manifest: "/site.webmanifest?v=5",
+  manifest: "/site.webmanifest?v=6",
   icons: {
     icon: [
-      { url: "/favicon-96.png?v=5", sizes: "96x96", type: "image/png" },
-      { url: "/icon-192.png?v=5", sizes: "192x192", type: "image/png" },
-      { url: "/favicon.ico?v=5", sizes: "48x48", type: "image/x-icon" },
-      { url: "/icon.svg?v=5", type: "image/svg+xml", sizes: "any" },
+      { url: "/favicon-96.png?v=6", sizes: "96x96", type: "image/png" },
+      { url: "/icon-192.png?v=6", sizes: "192x192", type: "image/png" },
+      { url: "/favicon.ico?v=6", sizes: "48x48", type: "image/x-icon" },
+      { url: "/icon.svg?v=6", type: "image/svg+xml", sizes: "any" },
     ],
-    shortcut: [{ url: "/favicon.ico?v=5", type: "image/x-icon" }],
+    shortcut: [{ url: "/favicon.ico?v=6", type: "image/x-icon" }],
   },
   openGraph: {
     type: "website",
