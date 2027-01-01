@@ -21,7 +21,7 @@ export default function OpenGraphImage() {
           backgroundColor: "#FAF9F6",
           padding: "56px 64px",
           color: "#111315",
-          borderTop: "12px solid #0F5C4D",
+          borderTop: "12px solid #111315",
         }}
       >
         {/* Top Brand Row */}
@@ -36,17 +36,14 @@ export default function OpenGraphImage() {
             <svg
               xmlns="http://www.w3.org/2000/svg"
               viewBox="0 0 64 64"
-              width="50"
-              height="50"
+              width="52"
+              height="52"
             >
               <rect width="64" height="64" rx="14" fill="#111315" />
+              <path fill="#FAF9F6" d="M7.5 46L18.7 18H25.1L13.9 46H7.5Z" />
               <path
                 fill="#FAF9F6"
-                d="M12.5 16H20.5L30.5 30.8V43.4L20 27.9V48H12.5Z"
-              />
-              <path
-                fill="#58C4A3"
-                d="M51.5 16H43.5L33.5 30.8V43.4L44 27.9V48H51.5Z"
+                d="M17.9 46L29.1 18H41.8C50.8 18 56.5 23.4 56.5 32C56.5 40.6 50.8 46 41.8 46H29.7V42.5L36.0 26.8V40.6H41.5C47.0 40.6 50.3 37.3 50.3 32C50.3 26.7 47.0 23.4 41.5 23.4H33.34L24.3 46H17.9Z"
               />
             </svg>
             <div style={{ display: "flex", flexDirection: "column" }}>
@@ -64,11 +61,10 @@ export default function OpenGraphImage() {
               display: "flex",
               alignItems: "center",
               gap: 10,
-              border: "1px solid #0F5C4D",
-              backgroundColor: "#EAF4F1",
-              color: "#0F5C4D",
+              backgroundColor: "#111315",
+              color: "#FAF9F6",
               borderRadius: 999,
-              padding: "10px 20px",
+              padding: "10px 22px",
               fontSize: 16,
               fontWeight: 700,
             }}
@@ -104,17 +100,12 @@ export default function OpenGraphImage() {
         </div>
 
         {/* Bottom Anchored Proof Strip */}
-        <div
-          style={{
-            display: "flex",
-            gap: 20,
-          }}
-        >
+        <div style={{ display: "flex", gap: 20 }}>
           {[
             { label: "MANAGED META ADS", value: "$200K+ (13 Accounts)" },
             { label: "DR. WELL CPA CUT", value: "-21.3% · 1,465 Leads" },
             { label: "LIVE CLIENT BUILD", value: "karavanyapi.com SSR" },
-            { label: "LIVE DIAGNOSTIC", value: "11 AI Bots + 2 MB Cap" },
+            { label: "ENGLISH VERIFIED", value: "C1 Advanced (EF SET)" },
           ].map((item) => (
             <div
               key={item.label}
@@ -143,7 +134,7 @@ export default function OpenGraphImage() {
                   marginTop: 6,
                   fontSize: 20,
                   fontWeight: 800,
-                  color: "#0F5C4D",
+                  color: "#111315",
                 }}
               >
                 {item.value}

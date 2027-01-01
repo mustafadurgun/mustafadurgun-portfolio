@@ -107,7 +107,10 @@ export default function HomePage() {
 
           <h1 className="mt-6 max-w-3xl font-[family-name:var(--font-jakarta)] text-3xl font-extrabold tracking-tight text-[#111315] sm:text-5xl sm:leading-[1.1]">
             Technical SEO, GEO &amp; Paid Growth—backed by production{" "}
-            <span className="text-[#0f5c4d]">Next.js</span> shipping.
+            <span className="underline decoration-[#c8c3b8] decoration-[3px] underline-offset-[6px]">
+              Next.js
+            </span>{" "}
+            shipping.
           </h1>
 
           <p className="mt-5 max-w-2xl text-base leading-relaxed text-[#475059] sm:text-lg">
@@ -120,7 +123,7 @@ export default function HomePage() {
           <div className="mt-8 flex flex-wrap items-center gap-3">
             <Link
               href="/tools/geo-auditor"
-              className="inline-flex items-center gap-2 rounded-lg bg-[#111315] px-5 py-3 text-sm font-semibold text-[#faf9f6] transition-colors hover:bg-[#0f5c4d]"
+              className="inline-flex items-center gap-2 rounded-lg bg-[#111315] px-5 py-3 text-sm font-semibold text-[#faf9f6] transition-colors hover:bg-[#2a2f35]"
             >
               <Radar className="h-4 w-4" aria-hidden="true" />
               Test My Live GEO Auditor
@@ -136,7 +139,7 @@ export default function HomePage() {
               href={PERSON.liveClientBuild}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 px-3 py-3 text-sm font-medium text-[#0f5c4d] hover:underline"
+              className="inline-flex items-center gap-1.5 px-3 py-3 text-sm font-medium text-[#111315] underline decoration-[#cbd5e1] underline-offset-4 hover:decoration-[#111315]"
             >
               Live Client Build: karavanyapi.com
               <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
@@ -159,7 +162,7 @@ export default function HomePage() {
             <div className="rounded-xl border border-[#e4e1d9] bg-white p-4">
               <dt className="text-xs font-medium text-[#59626c]">Dr. Well Barcelona CPA</dt>
               <dd className="mt-1">
-                <span className="block font-[family-name:var(--font-jakarta)] text-2xl font-bold tabular-nums text-[#0f5c4d]">
+                <span className="block font-[family-name:var(--font-jakarta)] text-2xl font-bold tabular-nums text-[#111315]">
                   -21.3%
                 </span>
                 <span className="mt-0.5 block text-xs text-[#59626c]">
@@ -181,14 +184,14 @@ export default function HomePage() {
             <div className="rounded-xl border border-[#e4e1d9] bg-white p-4">
               <dt className="text-xs font-medium text-[#59626c]">English (EF SET Verified)</dt>
               <dd className="mt-1">
-                <span className="block font-[family-name:var(--font-jakarta)] text-2xl font-bold text-[#0f5c4d]">
+                <span className="block font-[family-name:var(--font-jakarta)] text-2xl font-bold text-[#111315]">
                   C1 Advanced
                 </span>
                 <a
                   href={PERSON.efSetCertUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="mt-0.5 inline-flex items-center gap-0.5 text-xs text-[#59626c] underline decoration-[#cbd5e1] underline-offset-2 hover:text-[#0f5c4d]"
+                  className="mt-0.5 inline-flex items-center gap-0.5 text-xs text-[#59626c] underline decoration-[#cbd5e1] underline-offset-2 hover:text-[#111315]"
                 >
                   63/100 · C2 Listening
                   <ArrowUpRight className="h-3 w-3" aria-hidden="true" />
@@ -203,7 +206,7 @@ export default function HomePage() {
       <section className="border-b border-[#e4e1d9] bg-[#111315] text-[#faf9f6]">
         <div className="mx-auto flex max-w-5xl flex-col gap-6 px-5 py-10 sm:flex-row sm:items-center sm:justify-between sm:px-8">
           <div className="max-w-2xl">
-            <p className="font-mono text-xs font-semibold uppercase tracking-wider text-[#6ee7b7]">
+            <p className="font-mono text-xs font-semibold uppercase tracking-wider text-[#c8c3b8]">
               Live Deterministic Tool · No Cloning Required
             </p>
             <h2 className="mt-2 font-[family-name:var(--font-jakarta)] text-xl font-bold sm:text-2xl">
@@ -217,7 +220,7 @@ export default function HomePage() {
           </div>
           <Link
             href="/tools/geo-auditor"
-            className="inline-flex shrink-0 items-center justify-center gap-2 rounded-lg bg-[#6ee7b7] px-5 py-3 text-sm font-bold text-[#0b2922] transition-colors hover:bg-[#a7f3d0]"
+            className="inline-flex shrink-0 items-center justify-center gap-2 rounded-lg bg-[#faf9f6] px-5 py-3 text-sm font-bold text-[#111315] transition-colors hover:bg-[#e7e4dc]"
           >
             Run a Free Audit
             <ArrowRight className="h-4 w-4" aria-hidden="true" />
@@ -229,7 +232,7 @@ export default function HomePage() {
       <section id="work" className="border-b border-[#e4e1d9] bg-[#faf9f6] py-16 sm:py-20">
         <div className="mx-auto max-w-5xl px-5 sm:px-8">
           <div className="max-w-2xl">
-            <p className="font-mono text-xs font-semibold uppercase tracking-wider text-[#0f5c4d]">
+            <p className="font-mono text-xs font-semibold uppercase tracking-wider text-[#59626c]">
               Proof of Work · SEAR Case Studies
             </p>
             <h2 className="mt-2 font-[family-name:var(--font-jakarta)] text-2xl font-extrabold tracking-tight text-[#111315] sm:text-3xl">
@@ -245,20 +248,20 @@ export default function HomePage() {
             {CASE_STUDIES.map((cs) => (
               <article
                 key={cs.slug}
-                className="group rounded-2xl border border-[#e4e1d9] bg-white p-6 transition-colors hover:border-[#0f5c4d]/50 sm:p-8"
+                className="group rounded-2xl border border-[#e4e1d9] bg-white p-6 transition-colors hover:border-[#111315] sm:p-8"
               >
                 <div className="flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between">
                   <div className="max-w-2xl">
                     <span className="inline-block rounded-md bg-[#f3f1ec] px-2.5 py-1 font-mono text-[11px] font-semibold text-[#374151]">
                       {cs.tag}
                     </span>
-                    <h3 className="mt-3 font-[family-name:var(--font-jakarta)] text-xl font-bold text-[#111315] group-hover:text-[#0f5c4d]">
+                    <h3 className="mt-3 font-[family-name:var(--font-jakarta)] text-xl font-bold text-[#111315] group-hover:underline group-hover:decoration-[#cbd5e1] group-hover:underline-offset-4">
                       <Link href={cs.slug}>{cs.title}</Link>
                     </h3>
                   </div>
 
                   <div className="shrink-0 rounded-xl border border-[#e4e1d9] bg-[#faf9f6] px-4 py-2.5 sm:text-right">
-                    <p className="font-[family-name:var(--font-jakarta)] text-lg font-extrabold text-[#0f5c4d]">
+                    <p className="font-[family-name:var(--font-jakarta)] text-lg font-extrabold text-[#111315]">
                       {cs.metric}
                     </p>
                     <p className="text-[11px] font-medium text-[#59626c]">{cs.metricSub}</p>
@@ -274,7 +277,7 @@ export default function HomePage() {
                       className="flex items-start gap-2 text-xs leading-relaxed text-[#374151]"
                     >
                       <CheckCircle2
-                        className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#0f5c4d]"
+                        className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#111315]"
                         aria-hidden="true"
                       />
                       <span>{item}</span>
@@ -285,7 +288,7 @@ export default function HomePage() {
                 <div className="mt-5">
                   <Link
                     href={cs.slug}
-                    className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#0f5c4d] hover:underline"
+                    className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#111315] underline decoration-[#cbd5e1] underline-offset-4 hover:decoration-[#111315]"
                   >
                     Read full SEAR case study
                     <ArrowRight className="h-4 w-4" aria-hidden="true" />
@@ -302,7 +305,7 @@ export default function HomePage() {
         <div className="mx-auto max-w-5xl px-5 sm:px-8">
           <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
             <div className="max-w-2xl">
-              <p className="font-mono text-xs font-semibold uppercase tracking-wider text-[#0f5c4d]">
+              <p className="font-mono text-xs font-semibold uppercase tracking-wider text-[#59626c]">
                 Programmatic SEO Pilot · 25 Static SSR Guides
               </p>
               <h2 className="mt-2 font-[family-name:var(--font-jakarta)] text-2xl font-extrabold tracking-tight text-[#111315]">
@@ -315,9 +318,9 @@ export default function HomePage() {
             </div>
             <Link
               href="/benchmarks"
-              className="inline-flex shrink-0 items-center gap-1.5 rounded-lg border border-[#d6d2c7] bg-[#faf9f6] px-4 py-2.5 text-xs font-semibold text-[#111315] transition-colors hover:border-[#0f5c4d] hover:text-[#0f5c4d]"
+              className="inline-flex shrink-0 items-center gap-1.5 rounded-lg border border-[#d6d2c7] bg-[#faf9f6] px-4 py-2.5 text-xs font-semibold text-[#111315] transition-colors hover:border-[#111315]"
             >
-              <BookOpen className="h-4 w-4 text-[#0f5c4d]" aria-hidden="true" />
+              <BookOpen className="h-4 w-4 text-[#111315]" aria-hidden="true" />
               Browse all 25 benchmarks
               <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
             </Link>
@@ -332,13 +335,13 @@ export default function HomePage() {
                   className="flex flex-col justify-between rounded-xl border border-[#e4e1d9] bg-[#faf9f6] p-4"
                 >
                   <div>
-                    <span className="font-mono text-[11px] font-semibold text-[#0f5c4d]">
+                    <span className="font-mono text-[11px] font-semibold text-[#59626c]">
                       5 Guides
                     </span>
                     <h3 className="mt-1 font-[family-name:var(--font-jakarta)] text-sm font-bold text-[#111315]">
                       <Link
                         href={`/benchmarks#${cluster.id}`}
-                        className="hover:text-[#0f5c4d] hover:underline"
+                        className="hover:underline"
                       >
                         {cluster.shortName}
                       </Link>
@@ -347,7 +350,7 @@ export default function HomePage() {
                       e.g.{" "}
                       <Link
                         href={`/benchmarks/${firstItem.slug}`}
-                        className="font-medium text-[#111315] underline decoration-[#cbd5e1] underline-offset-2 hover:text-[#0f5c4d]"
+                        className="font-medium text-[#111315] underline decoration-[#cbd5e1] underline-offset-2 hover:decoration-[#111315]"
                       >
                         {firstItem.badge}
                       </Link>
@@ -355,7 +358,7 @@ export default function HomePage() {
                   </div>
                   <Link
                     href={`/benchmarks#${cluster.id}`}
-                    className="mt-4 inline-flex items-center gap-1 text-xs font-semibold text-[#0f5c4d] hover:underline"
+                    className="mt-4 inline-flex items-center gap-1 text-xs font-semibold text-[#111315] hover:underline"
                   >
                     Explore cluster
                     <ArrowRight className="h-3 w-3" aria-hidden="true" />
@@ -375,7 +378,7 @@ export default function HomePage() {
           </h2>
           <div className="mt-8 grid gap-6 md:grid-cols-3">
             <div className="rounded-xl border border-[#e4e1d9] bg-[#faf9f6] p-6">
-              <div className="flex items-center gap-2 text-[#0f5c4d]">
+              <div className="flex items-center gap-2 text-[#111315]">
                 <Globe className="h-5 w-5" aria-hidden="true" />
                 <h3 className="font-[family-name:var(--font-jakarta)] text-base font-bold text-[#111315]">
                   Technical SEO &amp; GEO/AEO
@@ -389,7 +392,7 @@ export default function HomePage() {
             </div>
 
             <div className="rounded-xl border border-[#e4e1d9] bg-[#faf9f6] p-6">
-              <div className="flex items-center gap-2 text-[#0f5c4d]">
+              <div className="flex items-center gap-2 text-[#111315]">
                 <TrendingDown className="h-5 w-5" aria-hidden="true" />
                 <h3 className="font-[family-name:var(--font-jakarta)] text-base font-bold text-[#111315]">
                   Performance Marketing &amp; CRO
@@ -404,7 +407,7 @@ export default function HomePage() {
             </div>
 
             <div className="rounded-xl border border-[#e4e1d9] bg-[#faf9f6] p-6">
-              <div className="flex items-center gap-2 text-[#0f5c4d]">
+              <div className="flex items-center gap-2 text-[#111315]">
                 <Radar className="h-5 w-5" aria-hidden="true" />
                 <h3 className="font-[family-name:var(--font-jakarta)] text-base font-bold text-[#111315]">
                   AI-Native Web Shipping
@@ -424,7 +427,7 @@ export default function HomePage() {
       <section id="contact" className="bg-[#faf9f6] py-16 sm:py-20">
         <div className="mx-auto grid max-w-5xl gap-10 px-5 sm:px-8 lg:grid-cols-12">
           <div className="lg:col-span-5">
-            <p className="font-mono text-xs font-semibold uppercase tracking-wider text-[#0f5c4d]">
+            <p className="font-mono text-xs font-semibold uppercase tracking-wider text-[#59626c]">
               Resumes &amp; Direct Contact
             </p>
             <h2 className="mt-2 font-[family-name:var(--font-jakarta)] text-2xl font-extrabold tracking-tight text-[#111315]">
@@ -440,10 +443,10 @@ export default function HomePage() {
                 href="/cv/Mustafa_Durgun_CV_Technical_SEO_GEO.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center justify-between rounded-xl border border-[#d6d2c7] bg-white px-4 py-3.5 text-sm font-semibold text-[#111315] transition-colors hover:border-[#0f5c4d]"
+                className="flex items-center justify-between rounded-xl border border-[#d6d2c7] bg-white px-4 py-3.5 text-sm font-semibold text-[#111315] transition-colors hover:border-[#111315]"
               >
                 <span className="flex items-center gap-2.5">
-                  <FileText className="h-4 w-4 text-[#0f5c4d]" aria-hidden="true" />
+                  <FileText className="h-4 w-4 text-[#111315]" aria-hidden="true" />
                   CV — Technical SEO &amp; GEO Specialist (PDF)
                 </span>
                 <Download className="h-4 w-4 text-[#59626c]" aria-hidden="true" />
@@ -453,10 +456,10 @@ export default function HomePage() {
                 href="/cv/Mustafa_Durgun_CV_Growth_CRO_AI.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center justify-between rounded-xl border border-[#d6d2c7] bg-white px-4 py-3.5 text-sm font-semibold text-[#111315] transition-colors hover:border-[#0f5c4d]"
+                className="flex items-center justify-between rounded-xl border border-[#d6d2c7] bg-white px-4 py-3.5 text-sm font-semibold text-[#111315] transition-colors hover:border-[#111315]"
               >
                 <span className="flex items-center gap-2.5">
-                  <FileText className="h-4 w-4 text-[#0f5c4d]" aria-hidden="true" />
+                  <FileText className="h-4 w-4 text-[#111315]" aria-hidden="true" />
                   CV — Growth Marketer &amp; AI-Native CRO (PDF)
                 </span>
                 <Download className="h-4 w-4 text-[#59626c]" aria-hidden="true" />
@@ -466,7 +469,7 @@ export default function HomePage() {
             <div className="mt-6 flex flex-wrap gap-3">
               <a
                 href={`mailto:${PERSON.email}`}
-                className="inline-flex items-center gap-2 rounded-lg bg-[#111315] px-4 py-2.5 text-sm font-semibold text-white hover:bg-[#0f5c4d]"
+                className="inline-flex items-center gap-2 rounded-lg bg-[#111315] px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#2a2f35]"
               >
                 <Mail className="h-4 w-4" aria-hidden="true" />
                 {PERSON.email}

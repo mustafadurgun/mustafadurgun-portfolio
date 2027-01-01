@@ -90,14 +90,14 @@ export default function DrWellCaseStudyPage() {
 
       <Link
         href="/#work"
-        className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#0f5c4d] hover:underline"
+        className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#111315] hover:underline"
       >
         <ArrowLeft className="h-3.5 w-3.5" aria-hidden="true" />
         Back to all case studies
       </Link>
 
       <header className="mt-6 border-b border-[#e4e1d9] pb-8">
-        <p className="font-mono text-xs font-semibold uppercase tracking-wider text-[#0f5c4d]">
+        <p className="font-mono text-xs font-semibold uppercase tracking-wider text-[#59626c]">
           SEAR Case Study · Paid Social &amp; Account Architecture
         </p>
         <h1 className="mt-2 font-[family-name:var(--font-jakarta)] text-3xl font-extrabold tracking-tight text-[#111315] sm:text-4xl">
@@ -111,7 +111,7 @@ export default function DrWellCaseStudyPage() {
         <dl className="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-4">
           <div className="rounded-xl border border-[#e4e1d9] bg-white p-3.5">
             <dt className="text-[11px] font-medium text-[#59626c]">Cost / Conversation</dt>
-            <dd className="mt-1 font-[family-name:var(--font-jakarta)] text-xl font-extrabold text-[#0f5c4d]">
+            <dd className="mt-1 font-[family-name:var(--font-jakarta)] text-xl font-extrabold text-[#111315]">
               -21.3%
             </dd>
             <p className="text-[11px] text-[#59626c]">TRY 89.86 to 70.73</p>
@@ -222,7 +222,7 @@ export default function DrWellCaseStudyPage() {
                       <span
                         className={
                           row.role.startsWith("Winner")
-                            ? "rounded-full bg-[#eaf4f1] px-2.5 py-0.5 text-[11px] font-semibold text-[#0f5c4d]"
+                            ? "rounded-full bg-emerald-50 px-2.5 py-0.5 text-[11px] font-semibold text-emerald-800"
                             : "rounded-full bg-[#fef2f2] px-2.5 py-0.5 text-[11px] font-semibold text-[#b91c1c]"
                         }
                       >
@@ -304,14 +304,14 @@ export default function DrWellCaseStudyPage() {
       <footer className="mt-12 flex flex-wrap items-center justify-between gap-4 border-t border-[#e4e1d9] pt-8">
         <Link
           href="/work/karavan-yapi"
-          className="inline-flex items-center gap-2 text-sm font-semibold text-[#0f5c4d] hover:underline"
+          className="inline-flex items-center gap-2 text-sm font-semibold text-[#111315] underline decoration-[#cbd5e1] underline-offset-4 hover:decoration-[#111315]"
         >
           Next Case Study: Karavan Yapi Next.js Technical SEO &amp; GEO
           <ArrowRight className="h-4 w-4" aria-hidden="true" />
         </Link>
         <Link
           href="/tools/geo-auditor"
-          className="rounded-lg bg-[#111315] px-4 py-2 text-xs font-semibold text-white hover:bg-[#0f5c4d]"
+          className="rounded-lg bg-[#111315] px-4 py-2 text-xs font-semibold text-white transition-colors hover:bg-[#2a2f35]"
         >
           Try Live GEO Auditor
         </Link>

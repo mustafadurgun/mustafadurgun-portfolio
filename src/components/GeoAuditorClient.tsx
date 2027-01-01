@@ -102,12 +102,12 @@ export default function GeoAuditorClient({ initialUrl }: { initialUrl?: string }
             value={url}
             onChange={(e) => setUrl(e.target.value)}
             placeholder="https://yourstartup.com/pricing"
-            className="w-full rounded-lg border border-[#d6d2c7] bg-[#faf9f6] px-4 py-3 font-mono text-sm text-[#111315] outline-none transition-colors focus:border-[#0f5c4d] focus:bg-white"
+            className="w-full rounded-lg border border-[#d6d2c7] bg-[#faf9f6] px-4 py-3 font-mono text-sm text-[#111315] outline-none transition-colors focus:border-[#111315] focus:bg-white"
           />
           <button
             type="submit"
             disabled={loading}
-            className="inline-flex shrink-0 items-center justify-center gap-2 rounded-lg bg-[#111315] px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#0f5c4d] disabled:opacity-60"
+            className="inline-flex shrink-0 items-center justify-center gap-2 rounded-lg bg-[#111315] px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#2a2f35] disabled:opacity-60"
           >
             {loading ? (
               <>
@@ -131,7 +131,7 @@ export default function GeoAuditorClient({ initialUrl }: { initialUrl?: string }
               type="button"
               disabled={loading}
               onClick={() => void runAudit(p.url)}
-              className="rounded-full border border-[#e4e1d9] bg-[#faf9f6] px-3 py-1 text-xs font-medium text-[#374151] transition-colors hover:border-[#0f5c4d] hover:text-[#0f5c4d] disabled:opacity-50"
+              className="rounded-full border border-[#e4e1d9] bg-[#faf9f6] px-3 py-1 text-xs font-medium text-[#374151] transition-colors hover:border-[#111315] hover:text-[#111315] disabled:opacity-50"
             >
               {p.label}
             </button>
@@ -181,7 +181,7 @@ export default function GeoAuditorClient({ initialUrl }: { initialUrl?: string }
                 <button
                   type="button"
                   onClick={handleCopyMarkdown}
-                  className="inline-flex items-center gap-1.5 rounded-lg border border-[#d6d2c7] bg-[#faf9f6] px-3.5 py-2.5 text-xs font-semibold text-[#111315] transition-colors hover:border-[#0f5c4d] hover:text-[#0f5c4d]"
+                  className="inline-flex items-center gap-1.5 rounded-lg border border-[#d6d2c7] bg-[#faf9f6] px-3.5 py-2.5 text-xs font-semibold text-[#111315] transition-colors hover:border-[#111315]"
                 >
                   {copied ? (
                     <>
@@ -216,7 +216,7 @@ export default function GeoAuditorClient({ initialUrl }: { initialUrl?: string }
                         ? "bg-[#b91c1c]"
                         : report.htmlSize.percentOfTwoMbLimit >= 65
                         ? "bg-[#d97706]"
-                        : "bg-[#0f5c4d]"
+                        : "bg-[#15803d]"
                     }`}
                     style={{ width: `${Math.min(100, report.htmlSize.percentOfTwoMbLimit)}%` }}
                   />
@@ -415,7 +415,7 @@ export default function GeoAuditorClient({ initialUrl }: { initialUrl?: string }
                       report.structuredData.allTypes.map((t) => (
                         <span
                           key={t}
-                          className="rounded-md bg-[#eaf4f1] px-2 py-0.5 font-mono text-[11px] font-semibold text-[#0f5c4d]"
+                          className="rounded-md bg-[#f3f1ec] px-2 py-0.5 font-mono text-[11px] font-semibold text-[#111315]"
                         >
                           {t}
                         </span>

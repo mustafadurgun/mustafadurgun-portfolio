@@ -61,14 +61,14 @@ export default async function GeoAuditorPage({
 
       <Link
         href="/"
-        className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#0f5c4d] hover:underline"
+        className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#111315] hover:underline"
       >
         <ArrowLeft className="h-3.5 w-3.5" aria-hidden="true" />
         Back to Portfolio
       </Link>
 
       <header className="mt-5 max-w-3xl">
-        <p className="font-mono text-xs font-semibold uppercase tracking-wider text-[#0f5c4d]">
+        <p className="font-mono text-xs font-semibold uppercase tracking-wider text-[#59626c]">
           Live Technical SEO &amp; GEO Diagnostic Tool
         </p>
         <h1 className="mt-2 font-[family-name:var(--font-jakarta)] text-3xl font-extrabold tracking-tight text-[#111315] sm:text-4xl">
